@@ -16,7 +16,7 @@ Overall, this project enhanced practical skills in data cleaning, modelling, ana
 * Overview Page: High-level KPIs, discovery timeline, and method distribution.
 <img width="640" height="410" alt="image" src="https://github.com/user-attachments/assets/6b7e46e4-0b12-463d-a7ed-42aebcae3a75" />
 
-* Planet Details Page ( with a slicer working)
+* Planet Details Page ( with a slicer working): Interactive filtering using slicers to inspect individual exoplanets.
 <img width="640" height="410" alt="image" src="https://github.com/user-attachments/assets/e734a55b-394d-4a14-81f1-41da64302c0e" />
 
 * AI Insights
