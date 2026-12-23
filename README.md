@@ -19,6 +19,6 @@ Overall, this project enhanced practical skills in data cleaning, modelling, ana
 * Planet Details Page ( with a slicer working): Interactive filtering using slicers to inspect individual exoplanets.
 <img width="640" height="410" alt="image" src="https://github.com/user-attachments/assets/e734a55b-394d-4a14-81f1-41da64302c0e" />
 
-* AI Insights
+* AI Insights: Key influencers and decomposition tree analyzing detectability factors.
 <img width="620" height="410" alt="image" src="https://github.com/user-attachments/assets/8021359c-84c0-45e9-87db-cef63ed81b36" />
 
