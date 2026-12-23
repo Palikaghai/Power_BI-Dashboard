@@ -10,7 +10,7 @@ Overall, this project enhanced practical skills in data cleaning, modelling, ana
 * It serves as a strong example of how modern BI tools can simplify complex datasets and communicate insights effectively to diverse audiences.
 
 # WHOLE DASHBOARD SNAPSHOTS
-* Front Page
+* Front Page: Executive title screen and navigation hub.
 <img width="620" height="400" alt="image" src="https://github.com/user-attachments/assets/2aa17294-63f2-4577-afeb-3f45456348cf" />
 
 * Overview Page
