@@ -13,7 +13,7 @@ Overall, this project enhanced practical skills in data cleaning, modelling, ana
 * Front Page: Executive title screen and navigation hub.
 <img width="620" height="400" alt="image" src="https://github.com/user-attachments/assets/2aa17294-63f2-4577-afeb-3f45456348cf" />
 
-* Overview Page
+* Overview Page: High-level KPIs, discovery timeline, and method distribution.
 <img width="640" height="410" alt="image" src="https://github.com/user-attachments/assets/6b7e46e4-0b12-463d-a7ed-42aebcae3a75" />
 
 * Planet Details Page ( with a slicer working)
